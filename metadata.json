@@ -1,0 +1,9 @@
+
+{
+  "name": "EduConnect: Student-Tutor Community",
+  "description": "A comprehensive community platform for PCMB students to connect with tutors, access study materials, and engage in real-time learning discussions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
